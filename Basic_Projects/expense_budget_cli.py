@@ -1,5 +1,5 @@
 print("----Personal Expense----")
-fileurl=r"C:\Users\INOOOOOOO\OneDrive\Desktop\fake\txt\hib.txt"
+fileurl=r"hib.txt"
 
 budget={}
 
