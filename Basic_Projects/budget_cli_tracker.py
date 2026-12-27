@@ -1,21 +1,21 @@
 def re4():
-    with open(r"t.txt","r") as f:
+    with open(r"tb.txt","r") as f:
         read=f.read()
         print(read)
 def addin():
     addincome=input("enter amount:")
-    with open (r"t.txt","a+") as ff:
+    with open (r"tb.txt","a+") as ff:
         ff.write(f"$.{addincome}\n")
         print(f"you add income {addincome}")
 
 def addex():
     addexpense=input("enter expense:")
-    with open (r"t.txt","a+") as fff:
+    with open (r"tb.txt","a+") as fff:
         fff.write(f"@.{addexpense}\n")
         print(f"you add expense {addexpense}")
 
 def de():
-    with open (r"t.txt","w") as ffff:
+    with open (r"tb.txt","w") as ffff:
         ffff.write(f"welcome to yoyo\n")
         print("all history delete.")
 
